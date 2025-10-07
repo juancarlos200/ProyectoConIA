@@ -1,0 +1,1385 @@
+{
+  "requesterUsername": "juancarlos200",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/146794193",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_2eef715b-107e-48f8-8395-1835346c8004",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 1248
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 1249
+            },
+            "text": "crea un archivo en java con una clase main, una clase controller que tenga atributo jugador jugador, enemigo enemigo, jefe jefe, batalla batalla, item item, guerrero guerrero, esplorador explorador y vistabatalla vistaBatalla, todas esas son para crear cosas y agregale sus metodos correspondientes como movimientoJugador, ataqueEnemigo,estadoBatalla,salirBatalla luego luego crea una clase llamada batalla con los atributos jugador enemigo y turno que es boolena y ha esta tambien haz sus metodos que le corresponden, luego crea una clase llamada enemigo con los atributos nombre, vida, ataque y luego a esta tambien agregale sus metodos que le corresponden, tambien crea una clase llamada item con los atributos nombre, ataque, turnos y agregale sus respectivos metodos que no son mas de 3, tambien crea una clase llamda jugador con sus atributos nombre, vida, ataque y ponle sus respectivos metodos, luego crea una clase llamada jefe  con sus atrivutos que son nombre, vida,ataque y con sus metodos que le corresponden, ahora crea otra clase llamda guerrero con sus atributos que son nombre, vida  y ataque y con sus respectivos metodos,crea una clase llamada explorador con sus atributos que son nombre, vida y ataque y sus respectivos metodos ",
+            "kind": "text"
+          }
+        ],
+        "text": "crea un archivo en java con una clase main, una clase controller que tenga atributo jugador jugador, enemigo enemigo, jefe jefe, batalla batalla, item item, guerrero guerrero, esplorador explorador y vistabatalla vistaBatalla, todas esas son para crear cosas y agregale sus metodos correspondientes como movimientoJugador, ataqueEnemigo,estadoBatalla,salirBatalla luego luego crea una clase llamada batalla con los atributos jugador enemigo y turno que es boolena y ha esta tambien haz sus metodos que le corresponden, luego crea una clase llamada enemigo con los atributos nombre, vida, ataque y luego a esta tambien agregale sus metodos que le corresponden, tambien crea una clase llamada item con los atributos nombre, ataque, turnos y agregale sus respectivos metodos que no son mas de 3, tambien crea una clase llamda jugador con sus atributos nombre, vida, ataque y ponle sus respectivos metodos, luego crea una clase llamada jefe  con sus atrivutos que son nombre, vida,ataque y con sus metodos que le corresponden, ahora crea otra clase llamda guerrero con sus atributos que son nombre, vida  y ataque y con sus respectivos metodos,crea una clase llamada explorador con sus atributos que son nombre, vida y ataque y sus respectivos metodos "
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Determining user intent...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Searching project template index...",
+            "uris": {}
+          }
+        },
+        {
+          "value": "Sure, here's a proposed directory structure for a Java project app:\n\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Generating workspace preview...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Generating workspace preview...",
+            "uris": {}
+          }
+        },
+        {
+          "label": "java-battle-app",
+          "uri": {
+            "$mid": 1,
+            "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app",
+            "path": "/java-battle-app",
+            "scheme": "vscode-copilot-workspace",
+            "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+          },
+          "children": [
+            {
+              "label": "java-battle-app",
+              "uri": {
+                "$mid": 1,
+                "fsPath": "\\java-battle-app\\java-battle-app",
+                "_sep": 1,
+                "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app",
+                "path": "/java-battle-app/java-battle-app",
+                "scheme": "vscode-copilot-workspace",
+                "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+              },
+              "children": [
+                {
+                  "label": "src",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "\\java-battle-app\\java-battle-app\\src",
+                    "_sep": 1,
+                    "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src",
+                    "path": "/java-battle-app/java-battle-app/src",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                  },
+                  "children": [
+                    {
+                      "label": "Main.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Main.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Main.java",
+                        "path": "/java-battle-app/java-battle-app/src/Main.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Controller.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Controller.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Controller.java",
+                        "path": "/java-battle-app/java-battle-app/src/Controller.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Battle.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Battle.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Battle.java",
+                        "path": "/java-battle-app/java-battle-app/src/Battle.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Enemy.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Enemy.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Enemy.java",
+                        "path": "/java-battle-app/java-battle-app/src/Enemy.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Item.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Item.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Item.java",
+                        "path": "/java-battle-app/java-battle-app/src/Item.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Player.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Player.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Player.java",
+                        "path": "/java-battle-app/java-battle-app/src/Player.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Boss.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Boss.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Boss.java",
+                        "path": "/java-battle-app/java-battle-app/src/Boss.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Warrior.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Warrior.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Warrior.java",
+                        "path": "/java-battle-app/java-battle-app/src/Warrior.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "Explorer.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\Explorer.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/Explorer.java",
+                        "path": "/java-battle-app/java-battle-app/src/Explorer.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    },
+                    {
+                      "label": "BattleView.java",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "\\java-battle-app\\java-battle-app\\src\\BattleView.java",
+                        "_sep": 1,
+                        "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/src/BattleView.java",
+                        "path": "/java-battle-app/java-battle-app/src/BattleView.java",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "README.md",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "\\java-battle-app\\java-battle-app\\README.md",
+                    "_sep": 1,
+                    "external": "vscode-copilot-workspace://7693abde-6b5e-4667-80ae-f4b861e57a1f/java-battle-app/java-battle-app/README.md",
+                    "path": "/java-battle-app/java-battle-app/README.md",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "7693abde-6b5e-4667-80ae-f4b861e57a1f"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "value": "\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "uris": {}
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "github.copilot.createProject /8",
+            "id": "__vsc94c80c42-52c9-4120-a1db-15378811cc75",
+            "title": "Create Workspace...",
+            "arguments": [
+              "github.copilot.createProject /8"
+            ]
+          }
+        }
+      ],
+      "responseId": "response_231b5118-b7dc-4d0c-9e92-21b43f9427ba",
+      "result": {
+        "timings": {
+          "firstProgress": 6037,
+          "totalElapsed": 6651
+        },
+        "metadata": {
+          "codeBlocks": [],
+          "toolCallRounds": [
+            {
+              "response": "Sure, here's a proposed directory structure for a Java project app:\n\n```filetree\njava-battle-app\n├── src\n│   ├── Main.java\n│   ├── Controller.java\n│   ├── Battle.java\n│   ├── Enemy.java\n│   ├── Item.java\n│   ├── Player.java\n│   ├── Boss.java\n│   ├── Warrior.java\n│   ├── Explorer.java\n│   └── BattleView.java\n├── README.md\n```\n",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "226862d4-5c0d-4ce0-b2a0-de9cb118e725"
+            }
+          ],
+          "modelMessageId": "906b18d7-3bb7-41f0-b341-e8ff661d60e8",
+          "responseId": "7693abde-6b5e-4667-80ae-f4b861e57a1f",
+          "sessionId": "e7e04ee2-8555-4fd2-8dda-2593d529ad3d",
+          "agentId": "github.copilot.workspace",
+          "command": "new"
+        },
+        "details": "GPT-4.1 • 1x"
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.31.5",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.workspace",
+        "description": "Ask about your workspace",
+        "when": "!github.copilot.interactiveSession.disabled",
+        "metadata": {
+          "sampleRequest": "How do I build this project?",
+          "themeIcon": {
+            "id": "code"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "workspace",
+        "fullName": "Workspace",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "explain",
+            "description": "Explain how the code in your active editor works"
+          },
+          {
+            "name": "tests",
+            "description": "Generate unit tests for the selected code",
+            "disambiguation": [
+              {
+                "category": "create_tests",
+                "description": "The user wants to generate unit tests.",
+                "examples": [
+                  "Generate tests for my selection using pytest."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "fix",
+            "description": "Propose a fix for the problems in the selected code",
+            "sampleRequest": "There is a problem in this code. Rewrite the code to show it with the bug fixed."
+          },
+          {
+            "name": "new",
+            "description": "Scaffold code for a new file or project in a workspace",
+            "sampleRequest": "Create a RESTful API server using typescript",
+            "isSticky": true,
+            "disambiguation": [
+              {
+                "category": "create_new_workspace_or_extension",
+                "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+                "examples": [
+                  "Scaffold a Node server.",
+                  "Create a sample project which uses the fileSystemProvider API.",
+                  "react application"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "newNotebook",
+            "description": "Create a new Jupyter Notebook",
+            "sampleRequest": "How do I create a notebook to load data from a csv file?",
+            "disambiguation": [
+              {
+                "category": "create_jupyter_notebook",
+                "description": "The user wants to create a new Jupyter notebook in Visual Studio Code.",
+                "examples": [
+                  "Create a notebook to analyze this CSV file."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "setupTests",
+            "description": "Set up tests in your project (Experimental)",
+            "sampleRequest": "add playwright tests to my project",
+            "when": "config.github.copilot.chat.setupTests.enabled",
+            "disambiguation": [
+              {
+                "category": "set_up_tests",
+                "description": "The user wants to configure project test setup, framework, or test runner. The user does not want to fix their existing tests.",
+                "examples": [
+                  "Set up tests for this project."
+                ]
+              }
+            ]
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "workspace_project_questions",
+            "description": "The user wants to learn about or update the code or files in their current workspace. Questions in this category may be about understanding what the whole workspace does or locating the implementation of some code. This does not include generating or updating tests.",
+            "examples": [
+              "What does this project do?"
+            ]
+          },
+          {
+            "category": "find_code_in_workspace",
+            "description": "The user wants to locate the implementation of some functionality in their current workspace.",
+            "examples": [
+              "Where is the tree widget implemented?"
+            ]
+          },
+          {
+            "category": "generate_with_workspace_context",
+            "description": "The user wants to generate code based on multiple files in the workspace and did not specify which files to reference.",
+            "examples": [
+              "Create a README for this project."
+            ]
+          }
+        ]
+      },
+      "slashCommand": {
+        "name": "new",
+        "description": "Scaffold code for a new file or project in a workspace",
+        "sampleRequest": "Create a RESTful API server using typescript",
+        "isSticky": true,
+        "disambiguation": [
+          {
+            "category": "create_new_workspace_or_extension",
+            "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+            "examples": [
+              "Scaffold a Node server.",
+              "Create a sample project which uses the fileSystemProvider API.",
+              "react application"
+            ]
+          }
+        ]
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timestamp": 1759843728876,
+      "modelId": "copilot/gpt-4.1"
+    },
+    {
+      "requestId": "request_b3943280-edec-473b-b931-e50b7ce89462",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 24
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 25
+            },
+            "text": "puedes pasarlo a español",
+            "kind": "text"
+          }
+        ],
+        "text": "puedes pasarlo a español"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.file",
+            "name": "file:Explorer.java",
+            "value": {
+              "$mid": 1,
+              "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorer.java",
+              "_sep": 1,
+              "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+              "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+              "scheme": "file"
+            },
+            "modelDescription": "User's active file"
+          }
+        ]
+      },
+      "response": [
+        {
+          "value": "```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          },
+          "uris": {}
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorer.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Explorador {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Explorador(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() {\n        return nombre;\n    }\n\n    public int getVida() {\n        return vida;\n    }\n\n    public void setVida(int vida) {\n        this.vida = vida;\n    }\n\n    public int getAtaque() {\n        return ataque;\n    }\n\n    public void explorar() {\n        // Método para explorar el entorno\n    }\n\n    public void usarItem(Item item) {\n        // Método para usar un objeto\n    }\n\n    public void descansar() {\n        // Método para descansar y recuperar vida\n    }\n}\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "responseId": "response_bc1a001b-dfba-4269-a8a2-f17a56c50f4b",
+      "result": {
+        "timings": {
+          "firstProgress": 900,
+          "totalElapsed": 1656
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "public class Explorador {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Explorador(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() {\n        return nombre;\n    }\n\n    public int getVida() {\n        return vida;\n    }\n\n    public void setVida(int vida) {\n        this.vida = vida;\n    }\n\n    public int getAtaque() {\n        return ataque;\n    }\n\n    public void explorar() {\n        // Método para explorar el entorno\n    }\n\n    public void usarItem(Item item) {\n        // Método para usar un objeto\n    }\n\n    public void descansar() {\n        // Método para descansar y recuperar vida\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": ""
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorer.java\npublic class Explorador {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Explorador(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() {\n        return nombre;\n    }\n\n    public int getVida() {\n        return vida;\n    }\n\n    public void setVida(int vida) {\n        this.vida = vida;\n    }\n\n    public int getAtaque() {\n        return ataque;\n    }\n\n    public void explorar() {\n        // Método para explorar el entorno\n    }\n\n    public void usarItem(Item item) {\n        // Método para usar un objeto\n    }\n\n    public void descansar() {\n        // Método para descansar y recuperar vida\n    }\n}\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "99cf896f-1fc4-4f5c-b83d-05384632ffee"
+            }
+          ],
+          "modelMessageId": "2fc3e34d-1eae-45fc-9393-30a6344a276d",
+          "responseId": "5a1b461f-40dd-40c1-b1fd-dfc0298f2a79",
+          "sessionId": "e47a44cb-9b9a-4cea-b07e-33e4ebbf8d64",
+          "agentId": "github.copilot.default"
+        },
+        "details": "GPT-4.1 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-8c4d94c7-06f9-4e21-9b2a-f8a3691ed7f7"
+        }
+      ],
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.31.5",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false,
+          "requester": {
+            "name": "juancarlos200",
+            "icon": {
+              "$mid": 1,
+              "path": "/u/146794193",
+              "scheme": "https",
+              "authority": "avatars.githubusercontent.com",
+              "query": "v=4"
+            }
+          }
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorer.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorer.java",
+            "scheme": "file"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timestamp": 1759843839573,
+      "modelId": "copilot/gpt-4.1"
+    },
+    {
+      "requestId": "request_2b19f11e-9309-4b0f-9c2e-96d1222db79e",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 48
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 49
+            },
+            "text": "todas las clases cambialas  y ponelas en español",
+            "kind": "text"
+          }
+        ],
+        "text": "todas las clases cambialas  y ponelas en español"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.file",
+            "name": "file:Explorador.java",
+            "value": {
+              "$mid": 1,
+              "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorador.java",
+              "_sep": 1,
+              "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+              "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+              "scheme": "file"
+            },
+            "modelDescription": "User's active file"
+          }
+        ]
+      },
+      "response": [
+        {
+          "value": "Claro, aquí tienes un ejemplo de cómo deberían llamarse y estructurarse todas las clases en español, siguiendo el mismo estilo que tu clase ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "Explorador",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 14,
+                "endLineNumber": 1,
+                "endColumn": 14
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorador.java",
+                "_sep": 1,
+                "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+                "path": "/D:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "5724ed0f-abef-4bd9-8598-d6ae54adb234"
+        },
+        {
+          "value": ":\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Jugador.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Jugador.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Jugador {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Jugador(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque\n    }\n\n    public void usarItem(Item item) {\n        // Lógica para usar un objeto\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Enemigo.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Enemigo.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Enemigo {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Enemigo(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque del enemigo\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Jefe.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Jefe.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Jefe.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Jefe {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Jefe(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacarEspecial() {\n        // Lógica de ataque especial del jefe\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Guerrero.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Guerrero.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Guerrero {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Guerrero(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque del guerrero\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Item.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Item.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Item.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Item {\n    private String nombre;\n    private int ataque;\n    private int turnos;\n\n    public Item(String nombre, int ataque, int turnos) {\n        this.nombre = nombre;\n        this.ataque = ataque;\n        this.turnos = turnos;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getAtaque() { return ataque; }\n    public int getTurnos() { return turnos; }\n\n    public void usar(Jugador jugador) {\n        // Lógica para usar el item\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Batalla.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Batalla.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Batalla {\n    private Jugador jugador;\n    private Enemigo enemigo;\n    private boolean turno; // true = jugador, false = enemigo\n\n    public Batalla(Jugador jugador, Enemigo enemigo) {\n        this.jugador = jugador;\n        this.enemigo = enemigo;\n        this.turno = true;\n    }\n\n    public void iniciar() {\n        // Lógica para iniciar la batalla\n    }\n\n    public void cambiarTurno() {\n        turno = !turno;\n    }\n\n    public boolean esTurnoJugador() {\n        return turno;\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/VistaBatalla.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/VistaBatalla.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class VistaBatalla {\n    public void mostrarEstado(Batalla batalla) {\n        // Mostrar estado de la batalla\n    }\n\n    public void mostrarMensaje(String mensaje) {\n        // Mostrar mensaje al usuario\n    }\n}\n```\n\n```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Controlador.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Controlador.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Controlador {\n    private Jugador jugador;\n    private Enemigo enemigo;\n    private Jefe jefe;\n    private Batalla batalla;\n    private Item item;\n    private Guerrero guerrero;\n    private Explorador explorador;\n    private VistaBatalla vistaBatalla;\n\n    public void movimientoJugador() {\n        // Lógica para mover al jugador\n    }\n\n    public void ataqueEnemigo() {\n        // Lógica para el ataque del enemigo\n    }\n\n    public void estadoBatalla() {\n        // Lógica para mostrar el estado de la batalla\n    }\n\n    public void salirBatalla() {\n        // Lógica para salir de la batalla\n    }\n}\n```\n\nSi necesitas la clase `Main` también, avísame.",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "responseId": "response_e5135e34-8f42-4067-96d4-838e14e7ab12",
+      "result": {
+        "timings": {
+          "firstProgress": 561,
+          "totalElapsed": 7712
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "public class Jugador {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Jugador(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque\n    }\n\n    public void usarItem(Item item) {\n        // Lógica para usar un objeto\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Jugador.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "Claro, aquí tienes un ejemplo de cómo deberían llamarse y estructurarse todas las clases en español, siguiendo el mismo estilo que tu clase :\n\n"
+            },
+            {
+              "code": "public class Enemigo {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Enemigo(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque del enemigo\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Enemigo.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "public class Jefe {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Jefe(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacarEspecial() {\n        // Lógica de ataque especial del jefe\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Jefe.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "public class Guerrero {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Guerrero(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque del guerrero\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Guerrero.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "public class Item {\n    private String nombre;\n    private int ataque;\n    private int turnos;\n\n    public Item(String nombre, int ataque, int turnos) {\n        this.nombre = nombre;\n        this.ataque = ataque;\n        this.turnos = turnos;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getAtaque() { return ataque; }\n    public int getTurnos() { return turnos; }\n\n    public void usar(Jugador jugador) {\n        // Lógica para usar el item\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Item.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "public class Batalla {\n    private Jugador jugador;\n    private Enemigo enemigo;\n    private boolean turno; // true = jugador, false = enemigo\n\n    public Batalla(Jugador jugador, Enemigo enemigo) {\n        this.jugador = jugador;\n        this.enemigo = enemigo;\n        this.turno = true;\n    }\n\n    public void iniciar() {\n        // Lógica para iniciar la batalla\n    }\n\n    public void cambiarTurno() {\n        turno = !turno;\n    }\n\n    public boolean esTurnoJugador() {\n        return turno;\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Batalla.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "public class VistaBatalla {\n    public void mostrarEstado(Batalla batalla) {\n        // Mostrar estado de la batalla\n    }\n\n    public void mostrarMensaje(String mensaje) {\n        // Mostrar mensaje al usuario\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/VistaBatalla.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "public class Controlador {\n    private Jugador jugador;\n    private Enemigo enemigo;\n    private Jefe jefe;\n    private Batalla batalla;\n    private Item item;\n    private Guerrero guerrero;\n    private Explorador explorador;\n    private VistaBatalla vistaBatalla;\n\n    public void movimientoJugador() {\n        // Lógica para mover al jugador\n    }\n\n    public void ataqueEnemigo() {\n        // Lógica para el ataque del enemigo\n    }\n\n    public void estadoBatalla() {\n        // Lógica para mostrar el estado de la batalla\n    }\n\n    public void salirBatalla() {\n        // Lógica para salir de la batalla\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Controlador.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": "\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "Claro, aquí tienes un ejemplo de cómo deberían llamarse y estructurarse todas las clases en español, siguiendo el mismo estilo que tu clase `Explorador`:\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Jugador.java\npublic class Jugador {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Jugador(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque\n    }\n\n    public void usarItem(Item item) {\n        // Lógica para usar un objeto\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Enemigo.java\npublic class Enemigo {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Enemigo(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque del enemigo\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Jefe.java\npublic class Jefe {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Jefe(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacarEspecial() {\n        // Lógica de ataque especial del jefe\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Guerrero.java\npublic class Guerrero {\n    private String nombre;\n    private int vida;\n    private int ataque;\n\n    public Guerrero(String nombre, int vida, int ataque) {\n        this.nombre = nombre;\n        this.vida = vida;\n        this.ataque = ataque;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getVida() { return vida; }\n    public void setVida(int vida) { this.vida = vida; }\n    public int getAtaque() { return ataque; }\n\n    public void atacar() {\n        // Lógica de ataque del guerrero\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Item.java\npublic class Item {\n    private String nombre;\n    private int ataque;\n    private int turnos;\n\n    public Item(String nombre, int ataque, int turnos) {\n        this.nombre = nombre;\n        this.ataque = ataque;\n        this.turnos = turnos;\n    }\n\n    public String getNombre() { return nombre; }\n    public int getAtaque() { return ataque; }\n    public int getTurnos() { return turnos; }\n\n    public void usar(Jugador jugador) {\n        // Lógica para usar el item\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Batalla.java\npublic class Batalla {\n    private Jugador jugador;\n    private Enemigo enemigo;\n    private boolean turno; // true = jugador, false = enemigo\n\n    public Batalla(Jugador jugador, Enemigo enemigo) {\n        this.jugador = jugador;\n        this.enemigo = enemigo;\n        this.turno = true;\n    }\n\n    public void iniciar() {\n        // Lógica para iniciar la batalla\n    }\n\n    public void cambiarTurno() {\n        turno = !turno;\n    }\n\n    public boolean esTurnoJugador() {\n        return turno;\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\VistaBatalla.java\npublic class VistaBatalla {\n    public void mostrarEstado(Batalla batalla) {\n        // Mostrar estado de la batalla\n    }\n\n    public void mostrarMensaje(String mensaje) {\n        // Mostrar mensaje al usuario\n    }\n}\n```\n\n```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Controlador.java\npublic class Controlador {\n    private Jugador jugador;\n    private Enemigo enemigo;\n    private Jefe jefe;\n    private Batalla batalla;\n    private Item item;\n    private Guerrero guerrero;\n    private Explorador explorador;\n    private VistaBatalla vistaBatalla;\n\n    public void movimientoJugador() {\n        // Lógica para mover al jugador\n    }\n\n    public void ataqueEnemigo() {\n        // Lógica para el ataque del enemigo\n    }\n\n    public void estadoBatalla() {\n        // Lógica para mostrar el estado de la batalla\n    }\n\n    public void salirBatalla() {\n        // Lógica para salir de la batalla\n    }\n}\n```\n\nSi necesitas la clase `Main` también, avísame.",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "75b9403c-609d-4f6c-98f6-5261da21186e"
+            }
+          ],
+          "modelMessageId": "af06890b-0305-4308-8aed-2aec215bdb23",
+          "responseId": "c949ee47-9559-48e4-a92a-26273ee38a92",
+          "sessionId": "e47a44cb-9b9a-4cea-b07e-33e4ebbf8d64",
+          "agentId": "github.copilot.default"
+        },
+        "details": "GPT-4.1 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-9bffab81-6f93-4b7b-8914-fbed57aad077"
+        },
+        {
+          "suggestionId": "sgt-f98e1223-6310-4aca-889a-b8cf9d1d280b"
+        },
+        {
+          "suggestionId": "sgt-d8a0d1ff-a0f1-4ace-a45b-fdd3b22f098f"
+        },
+        {
+          "suggestionId": "sgt-b14bf972-ff04-4c31-8688-9305415e9b6c"
+        },
+        {
+          "suggestionId": "sgt-bbadb6d5-bf2d-449e-9fb5-e663c758d95b"
+        },
+        {
+          "suggestionId": "sgt-458a18e1-5230-49c1-ae0d-ad00635c1c40"
+        },
+        {
+          "suggestionId": "sgt-14ab76bf-1c09-4a41-8094-7156227f2829"
+        }
+      ],
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.31.5",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false,
+          "requester": {
+            "name": "juancarlos200",
+            "icon": {
+              "$mid": 1,
+              "path": "/u/146794193",
+              "scheme": "https",
+              "authority": "avatars.githubusercontent.com",
+              "query": "v=4"
+            }
+          }
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorador.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+            "scheme": "file"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timestamp": 1759843888189,
+      "modelId": "copilot/gpt-4.1"
+    },
+    {
+      "requestId": "request_661912e4-69ef-4713-a6b1-4354ff398366",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 10
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 11
+            },
+            "text": "si tambien",
+            "kind": "text"
+          }
+        ],
+        "text": "si tambien"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.file",
+            "name": "file:Explorador.java",
+            "value": {
+              "$mid": 1,
+              "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorador.java",
+              "_sep": 1,
+              "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+              "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+              "scheme": "file"
+            },
+            "modelDescription": "User's active file"
+          }
+        ]
+      },
+      "response": [
+        {
+          "value": "```java\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          },
+          "uris": {}
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Main.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Main.java",
+            "path": "/D:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Main.java",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "public class Main {\n    public static void main(String[] args) {\n        // Ejemplo de creación de objetos y uso de clases\n        Jugador jugador = new Jugador(\"Carlos\", 100, 20);\n        Enemigo enemigo = new Enemigo(\"Goblin\", 50, 10);\n        Jefe jefe = new Jefe(\"Dragón\", 200, 30);\n        Guerrero guerrero = new Guerrero(\"Leon\", 120, 25);\n        Explorador explorador = new Explorador(\"Ana\", 90, 15);\n        Item pocion = new Item(\"Poción de Vida\", 0, 1);\n        Batalla batalla = new Batalla(jugador, enemigo);\n        VistaBatalla vista = new VistaBatalla();\n\n        Controlador controlador = new Controlador();\n        // Aquí puedes agregar lógica para probar los métodos\n        vista.mostrarMensaje(\"¡Bienvenido al juego de batalla!\");\n        vista.mostrarEstado(batalla);\n    }\n}\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "responseId": "response_2aa4c7e5-94b1-4249-be65-b92a65aa0a4e",
+      "result": {
+        "timings": {
+          "firstProgress": 789,
+          "totalElapsed": 2305
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "public class Main {\n    public static void main(String[] args) {\n        // Ejemplo de creación de objetos y uso de clases\n        Jugador jugador = new Jugador(\"Carlos\", 100, 20);\n        Enemigo enemigo = new Enemigo(\"Goblin\", 50, 10);\n        Jefe jefe = new Jefe(\"Dragón\", 200, 30);\n        Guerrero guerrero = new Guerrero(\"Leon\", 120, 25);\n        Explorador explorador = new Explorador(\"Ana\", 90, 15);\n        Item pocion = new Item(\"Poción de Vida\", 0, 1);\n        Batalla batalla = new Batalla(jugador, enemigo);\n        VistaBatalla vista = new VistaBatalla();\n\n        Controlador controlador = new Controlador();\n        // Aquí puedes agregar lógica para probar los métodos\n        vista.mostrarMensaje(\"¡Bienvenido al juego de batalla!\");\n        vista.mostrarEstado(batalla);\n    }\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Main.java",
+                "scheme": "file"
+              },
+              "language": "java",
+              "markdownBeforeBlock": ""
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "```java\n// filepath: d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Main.java\npublic class Main {\n    public static void main(String[] args) {\n        // Ejemplo de creación de objetos y uso de clases\n        Jugador jugador = new Jugador(\"Carlos\", 100, 20);\n        Enemigo enemigo = new Enemigo(\"Goblin\", 50, 10);\n        Jefe jefe = new Jefe(\"Dragón\", 200, 30);\n        Guerrero guerrero = new Guerrero(\"Leon\", 120, 25);\n        Explorador explorador = new Explorador(\"Ana\", 90, 15);\n        Item pocion = new Item(\"Poción de Vida\", 0, 1);\n        Batalla batalla = new Batalla(jugador, enemigo);\n        VistaBatalla vista = new VistaBatalla();\n\n        Controlador controlador = new Controlador();\n        // Aquí puedes agregar lógica para probar los métodos\n        vista.mostrarMensaje(\"¡Bienvenido al juego de batalla!\");\n        vista.mostrarEstado(batalla);\n    }\n}\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "c1252cc1-e144-4e1b-aad1-95ca9a8b1007"
+            }
+          ],
+          "modelMessageId": "2b4bdd78-e0b1-4205-98c3-a11541ad42e3",
+          "responseId": "27411366-074f-471f-86b5-b498ad49f37d",
+          "sessionId": "e47a44cb-9b9a-4cea-b07e-33e4ebbf8d64",
+          "agentId": "github.copilot.default"
+        },
+        "details": "GPT-4.1 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-7a7fbb5a-7c85-4b82-b7be-f28902441abc"
+        }
+      ],
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.31.5",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false,
+          "requester": {
+            "name": "juancarlos200",
+            "icon": {
+              "$mid": 1,
+              "path": "/u/146794193",
+              "scheme": "https",
+              "authority": "avatars.githubusercontent.com",
+              "query": "v=4"
+            }
+          }
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "d:\\pc-noborrar\\escritorio\\Segundo Semestre U\\POO\\ProyectoConIA\\java-battle-app\\src\\Explorador.java",
+            "_sep": 1,
+            "external": "file:///d%3A/pc-noborrar/escritorio/Segundo%20Semestre%20U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+            "path": "/d:/pc-noborrar/escritorio/Segundo Semestre U/POO/ProyectoConIA/java-battle-app/src/Explorador.java",
+            "scheme": "file"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timestamp": 1759843904581,
+      "modelId": "copilot/gpt-4.1"
+    }
+  ]
+}
